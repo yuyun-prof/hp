@@ -939,6 +939,27 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .person-card small { display: block; margin-top: 10px; color: rgba(255,255,255,.55); }
 .open-position { border-style: dashed; }
 
+.international-notice {
+  margin-top: 32px;
+  padding: clamp(20px, 3.2vw, 32px);
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.16);
+  border-left: 4px solid var(--lime);
+  border-radius: var(--radius);
+}
+.international-notice h3 {
+  margin: 0 0 8px;
+  color: var(--lime);
+  font-size: clamp(18px, 2vw, 21px);
+  line-height: 1.35;
+}
+.international-notice p {
+  max-width: 88ch;
+  margin: 0;
+  color: rgba(255,255,255,.88);
+  overflow-wrap: break-word;
+}
+
 .avatar img{
   width:100%;
   height:100%;
